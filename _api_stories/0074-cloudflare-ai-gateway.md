@@ -3,7 +3,7 @@ title: Agents, Workers - Agents SDK reduces MCP schema conversion, adds exposure
   for MCP in Think and Code Mode SDK adds direct host APIs
 link: https://developers.cloudflare.com/changelog/post/2026-07-22-mcp-codemode-updates/
 published: '2026-07-22'
-provider: cloudflare
-repo: https://github.com/api-evangelist/cloudflare
+provider: cloudflare-ai-gateway
+repo: https://github.com/api-evangelist/cloudflare-ai-gateway
 domain: developers.cloudflare.com
 ---
